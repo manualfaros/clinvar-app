@@ -1,0 +1,19 @@
+# Core
+streamlit
+pandas
+numpy
+altair
+
+# Lectura de Excel
+openpyxl
+
+# Visualización en EDA
+matplotlib
+seaborn
+
+# Machine Learning / métricas
+scikit-learn
+scipy
+
+# Para notebooks
+jupyter
